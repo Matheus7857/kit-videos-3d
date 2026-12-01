@@ -70,7 +70,8 @@ export const Legenda: React.FC<{paginas: PaginaLegenda[]}> = ({paginas}) => {
             <span
               key={`${w.inicio}-${i}`}
               style={{
-                ...estiloTextoForte(LEGENDA.tamanho, acesa ? LEGENDA.corAtiva : COR.texto),
+                // Palavra muito longa (ex.: ArrayIndexOutOfBoundsException) encolhe para caber na largura.
+                ...estiloTextoForte(Math.min(LEGENDA.tamanho, Math.floor(LEGENDA.larguraMaxima / (w.texto.length * 0.78))), acesa ? LEGENDA.corAtiva : COR.texto),
                 display: 'inline-block',
                 transform: `translateY(${-14 * pulo}px)`,
               }}
