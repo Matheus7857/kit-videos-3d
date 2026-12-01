@@ -20,9 +20,9 @@ export const MARCA: {
   // null = a cor do estilo escolhido.
   destaque: string | null;
 } = {
-  nome: 'Seu Canal',
-  assinatura: 'SEU CANAL',
-  estilo: 'noite',
+  nome: 'omatheus.dev1',
+  assinatura: '@omatheus.dev1',
+  estilo: 'neon',
   destaque: null,
 };
 

@@ -49,12 +49,14 @@ export * from './pro';
 
 // Elementos 2D (por cima do 3D)
 export {Numero, Rotulo, Titulo} from './tela/textos';
+export {Codigo, Terminal, tokensJava, COR_CODIGO, type LinhaCodigo, type RealceCodigo} from './tela/Codigo';
+export {Armario} from './objetos/codigo';
 export {Legenda, estiloTextoForte} from './tela/Legenda';
 export {AreaSegura, BarraProgresso, EntradaCena, Marca, Vinheta} from './tela/moldura';
 
 // Animação, cores e fontes
 export {entrar, misturar, misturarVec, oscilar, progresso, sair, suave} from './animacao';
 export {AREA_SEGURA, COR, LEGENDA, PELE, ROUPA, type Vec3} from './tema';
-export {FONTE} from './fontes';
+export {FONTE, FONTE_CODIGO} from './fontes';
 export {AmbienciaContinua, Som, SONS, type TipoSom} from './sons';
 export {texturaBrilho} from './texturas';
